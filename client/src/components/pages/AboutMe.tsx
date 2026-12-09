@@ -1,13 +1,13 @@
-import Col from "../flex/Col";
+import Card from "../ui/Card"
+import PageHeader from "../ui/PageHeader"
 
-const AboutMe = () => {
-  return (
-    <Col className="items-center justify-center w-full h-full p-4">
-      <h1 className="text-3xl font-bold mb-4 text-component">About Me</h1>
-      <p className="text-lg text-comment max-w-2xl text-center">
-        Put something here
-      </p>
-    </Col>
-  );
-}
+const AboutMe = () => (
+  <>
+    <PageHeader title="About Me" />
+    <Card className="max-w-2xl p-5 md:p-6">
+      <p className="text-[15px] text-muted">Put something here</p>
+    </Card>
+  </>
+)
+
 export default AboutMe;

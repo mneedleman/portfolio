@@ -6,7 +6,7 @@ type Props = {
 }
 const Button = ({ onClick, className = "", children }: PropsWithChildren<Props>) => {
   return (
-    <div onClick={onClick} className={`cursor-pointer rounded-2xl bg-primary ${className}`}>
+    <div onClick={onClick} className={`cursor-pointer rounded-2xl bg-accent ${className}`}>
       {children}
     </div>
   )

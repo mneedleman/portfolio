@@ -26,7 +26,7 @@ const Toggle = ({
     <div className={containerClass}>
       {label && <Label {...{ label, labelClass }} />}
       <div className={`${inputContainerClass} ${checked ? `${rowStyle}-reverse` : rowStyle}`} onClick={onClick}>
-        <div className={`${inputClass} rounded-full bg-primary`} />
+        <div className={`${inputClass} rounded-full bg-accent`} />
       </div>
     </div>
   )

@@ -11,7 +11,7 @@ const Card = ({
   col = false,
   onClick,
   className = '',
-  bgColor = 'bg-tertiary',
+  bgColor = 'bg-raised',
   children
 }: PropsWithChildren<CardProps>) => {
   const containerClass = `

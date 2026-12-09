@@ -1,10 +1,5 @@
-import Col from "../flex/Col";
+import PageHeader from "../ui/PageHeader"
 
-const Blog = () => {
-  return (
-    <Col className="items-center justify-center w-full h-full p-4">
-      <h1 className="text-3xl font-bold mb-4 text-component">Blog</h1>
-    </Col>
-  );
-}
+const Blog = () => <PageHeader title="Blog" />
+
 export default Blog;

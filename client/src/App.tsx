@@ -1,28 +1,28 @@
 import { Route, Routes } from 'react-router'
 import { ToastContainer } from "react-toastify"
-import './App.css'
 import Home from './components/pages/Home'
 import Header from './components/header/Header'
 import AboutMe from './components/pages/AboutMe'
 import Blog from './components/pages/Blog'
 import Projects from './components/pages/Projects'
 import Contact from './components/pages/Contact'
+import PageHeader from './components/ui/PageHeader'
 
 const App = () => {
   return (
-    <div
-      className='absolute top-0 left-0 w-full flex flex-col items-start min-h-screen pb-6 text-raw border-raw border-none bg-background'
-    >
+    <div className="flex min-h-dvh flex-col bg-canvas text-ink">
       <Header />
-      <Routes>
-        <Route index element={<Home />} />
-        <Route path='/home' element={<Home />} />
-        <Route path='/about' element={<AboutMe />} />
-        <Route path='/blog' element={<Blog />} />
-        <Route path='/projects' element={<Projects />} />
-        <Route path='/contact' element={<Contact />} />
-        <Route path='*' element={<div>404 Not Found</div>} />
-      </Routes>
+      <main className="mx-auto w-full max-w-5xl flex-1 px-4 pt-5 pb-16 sm:px-6 md:pt-8 lg:px-10">
+        <Routes>
+          <Route index element={<Home />} />
+          <Route path='/home' element={<Home />} />
+          <Route path='/about' element={<AboutMe />} />
+          <Route path='/blog' element={<Blog />} />
+          <Route path='/projects' element={<Projects />} />
+          <Route path='/contact' element={<Contact />} />
+          <Route path='*' element={<PageHeader title="404" description="That page doesn't exist." />} />
+        </Routes>
+      </main>
       <ToastContainer />
     </div>
   )

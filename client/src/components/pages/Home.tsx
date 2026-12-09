@@ -1,11 +1,5 @@
-import Col from "../flex/Col"
+import PageHeader from "../ui/PageHeader"
 
-const Home = () => {
-  return (
-    <Col className="items-center justify-center w-full h-full p-4">
-      <h1 className="text-3xl font-bold mb-4 text-component">Home</h1>
-    </Col>
-  )
-}
+const Home = () => <PageHeader title="Home" />
 
 export default Home

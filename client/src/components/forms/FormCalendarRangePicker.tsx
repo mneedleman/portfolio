@@ -96,7 +96,7 @@ const FormCalendarRangePicker = () => {
   return (
     <Accordion
       labelClass="flex flex-row w-full justify-between py-2 items-center"
-      containerClass="flex flex-col w-full items-start p-2 text-left gap-2 bg-white rounded-2xl border"
+      containerClass="flex flex-col w-full items-start p-2 text-left gap-2 bg-surface rounded-2xl border border-line"
       iconClass="h-6 w-6"
       label={<span className="font-medium text-xl">Choose a Date Range</span>}
       description={
@@ -137,20 +137,20 @@ const FormCalendarRangePicker = () => {
             const inRange = startDate && endDate && isInRange(date, startDate, endDate)
 
             const buttonClass = isSelected
-              ? 'bg-primary text-white font-bold w-9'
+              ? 'bg-accent text-accent-ink font-bold w-9'
               : inRange
-                ? 'bg-tertiary rounded-none w-full'
-                : 'bg-white'
+                ? 'bg-raised rounded-none w-full'
+                : 'bg-surface'
 
             const bgClass = isSelected
               ? isEnd
-                ? 'bg-linear-to-r from-tertiary to-white'
+                ? 'bg-linear-to-r from-tertiary to-surface'
                 : endDate
-                  ? 'bg-linear-to-r from-white to-tertiary'
+                  ? 'bg-linear-to-r from-surface to-tertiary'
                   : ''
               : inRange
-                ? 'bg-tertiary'
-                : 'bg-white'
+                ? 'bg-raised'
+                : 'bg-surface'
 
             return (
               <div

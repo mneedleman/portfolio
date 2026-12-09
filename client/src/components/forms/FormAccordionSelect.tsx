@@ -83,7 +83,7 @@ const FormAccordionSelect = <T extends FieldValues,>({
 
             return (
               <li
-                className={`${selected && 'bg-secondary'} hover:bg-secondary cursor-pointer`}
+                className={`${selected && 'bg-raised'} hover:bg-raised cursor-pointer`}
                 key={option.value}
                 onClick={onClick}
               >

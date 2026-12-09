@@ -11,7 +11,7 @@ const HeaderIcon = ({ label, icon, col = false, onClick, containerClass }: Props
   const flexType = col ? 'flex-col' : 'flex-row'
   return (
     <div
-      className={`${containerClass} flex ${flexType} items-center cursor-pointer rounded hover:bg-tertiary`}
+      className={`${containerClass} flex ${flexType} items-center cursor-pointer rounded hover:bg-raised`}
       onClick={onClick}
     >
       {icon}

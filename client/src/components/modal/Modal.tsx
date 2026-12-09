@@ -20,7 +20,7 @@ type Props = {
 const Modal = ({
   open,
   setOpen,
-  bgColor = "bg-white",
+  bgColor = "bg-surface",
   className,
   children }: PropsWithChildren<Props>) => {
   if (!open) { return <></> }
