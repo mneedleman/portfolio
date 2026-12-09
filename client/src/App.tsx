@@ -7,6 +7,7 @@ import Blog from './components/pages/Blog'
 import Projects from './components/pages/Projects'
 import Contact from './components/pages/Contact'
 import PageHeader from './components/ui/PageHeader'
+import Footer from './components/layout/Footer'
 
 const App = () => {
   return (
@@ -23,6 +24,7 @@ const App = () => {
           <Route path='*' element={<PageHeader title="404" description="That page doesn't exist." />} />
         </Routes>
       </main>
+      <Footer />
       <ToastContainer />
     </div>
   )
