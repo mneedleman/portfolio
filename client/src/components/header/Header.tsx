@@ -3,7 +3,8 @@ import { cn } from "../../utils/cn"
 
 const NAV_ITEMS = [
   { to: "/home", label: "Home" },
-  { to: "/about", label: "About Me" },
+  // Hidden until the About Me page is ready (see todos.md)
+  // { to: "/about", label: "About Me" },
   { to: "/blog", label: "Blog" },
   { to: "/projects", label: "Projects" },
   { to: "/contact", label: "Contact" },

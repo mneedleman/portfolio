@@ -2,7 +2,8 @@ import { Route, Routes } from 'react-router'
 import { ToastContainer } from "react-toastify"
 import Home from './components/pages/Home'
 import Header from './components/header/Header'
-import AboutMe from './components/pages/AboutMe'
+// About Me is hidden until its content is written (see todos.md)
+// import AboutMe from './components/pages/AboutMe'
 import Blog from './components/pages/Blog'
 import Projects from './components/pages/Projects'
 import Contact from './components/pages/Contact'
@@ -17,7 +18,7 @@ const App = () => {
         <Routes>
           <Route index element={<Home />} />
           <Route path='/home' element={<Home />} />
-          <Route path='/about' element={<AboutMe />} />
+          {/* <Route path='/about' element={<AboutMe />} /> */}
           <Route path='/blog' element={<Blog />} />
           <Route path='/projects' element={<Projects />} />
           <Route path='/contact' element={<Contact />} />
