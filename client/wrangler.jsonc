@@ -1,0 +1,11 @@
+// Cloudflare deploy config: serves the Vite build as static files.
+// "name" must match the Worker's name in the Cloudflare dashboard.
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Direct visits to /projects, /contact, etc. get index.html so the app's router can handle them
+    "not_found_handling": "single-page-application"
+  }
+}
