@@ -5,6 +5,7 @@ import Header from './components/header/Header'
 // About Me is hidden until its content is written (see todos.md)
 // import AboutMe from './components/pages/AboutMe'
 import Blog from './components/pages/Blog'
+import BlogPost from './components/pages/BlogPost'
 import Projects from './components/pages/Projects'
 import Contact from './components/pages/Contact'
 import PageHeader from './components/ui/PageHeader'
@@ -20,6 +21,7 @@ const App = () => {
           <Route path='/home' element={<Home />} />
           {/* <Route path='/about' element={<AboutMe />} /> */}
           <Route path='/blog' element={<Blog />} />
+          <Route path='/blog/:slug' element={<BlogPost />} />
           <Route path='/projects' element={<Projects />} />
           <Route path='/contact' element={<Contact />} />
           <Route path='*' element={<PageHeader title="404" description="That page doesn't exist." />} />
